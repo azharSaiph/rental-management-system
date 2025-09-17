@@ -1,0 +1,19 @@
+Rental Management System
+
+A lightweight system designed to streamline the management of property rentals. It supports registration and tracking of agents, customers, guarantors (damiins), new homes, and rental homes.
+
+📋 Features
+
+Agent Registration – Add and manage real estate agents.
+
+Customer Registration – Store and track customer profiles.
+
+Damiin Registration – Manage guarantors linked to rental agreements.
+
+New Homes Management – Register and list newly available homes.
+
+Rental Homes Management – Track rented properties and their details.
+
+Search & Filter – Quickly locate agents, customers, or properties.
+
+Basic Reporting – View and export simple rental statistics (optional).
